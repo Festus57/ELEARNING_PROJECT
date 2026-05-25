@@ -1,0 +1,469 @@
+html{
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0px;
+    padding: 0px;
+    background-color: white;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+body::-webkit-scrollbar{
+    display: none;
+}
+
+/* Header */
+.header {
+    background-color: #1a73e8;
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.header label {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.header .men {
+    display: none;
+}
+.header .men img {
+    
+    width: 30px;
+    cursor: pointer;
+}
+
+/* Navigation Menu */
+.menu,
+.links {
+    background-color: white;
+    width: 100%;
+}
+
+.menu a,
+.links a,
+.menu button {
+    display: block;
+    text-decoration: none;
+    color: #333;
+}
+
+.links {
+    display: flex;
+    justify-content: center;
+    gap: 39px;
+   background-color: #fcfafa;
+    padding: 10px 0;
+}
+
+.links a:hover {
+    background-color: aliceblue;
+    padding: 10px 10px 10px;
+    border-radius: 7px;
+}
+
+/* Buttons */
+button {
+    padding: 5px 10px;
+    border: none;
+    cursor: pointer;
+    color: white;
+}
+
+button.login {
+    background-color: #1a73e8;
+    color: white;
+}
+
+button.login:hover {
+    background-color: #0b65f5;
+}
+.menu {
+    display: none;
+    position: absolute;
+    /* adjust as needed */
+    width: 100%;
+    background-color: rgb(246, 244, 244);
+    z-index: 10;
+}
+#inde.css a:hover{
+    text-decoration: underline;
+    color: #0b65f5;
+}
+
+.menu:nth-of-type(2) {
+    z-index: 11;
+    /* stacks above the first one */
+}
+
+.menu:nth-of-type(3) {
+    z-index: 1;
+}
+
+/*image in home page to be slided*/
+.word-welcome {
+    text-align: center;
+    margin: 30px 0;
+}
+
+.word-welcome h1 {
+    font-size: 36px;
+    color: #333;
+}
+
+.contain-image {
+    width: 60%;
+    height: 300px;
+    overflow: hidden;
+    margin-left: 15rem;
+    border-top-color: rgb(192, 24, 24);
+    border-radius: 13px;
+}
+
+figure {
+    position: relative;
+    left: 0;
+    width: 389%;
+    animation: 28s slide infinite;
+}
+
+.contain-image-slide {
+    position: relative;
+    width: 10%;
+    height: 15%;
+    float: left;
+}
+
+.contain-image-slide img {
+    width: 100%;
+    height: 360px;
+}
+
+@keyframes slide {
+    0% {
+        left: 0%;
+    }
+
+    60% {
+        left: -130%;
+    }
+}
+
+/* About Us */
+.about-us {
+    margin: 40px auto;
+    width: 90%;
+    background-color: #ebdfdf;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+.about-us h2 {
+    margin-bottom: 15px;
+}
+
+.about-us label {
+    display: block;
+    margin: 5px 0;
+}
+
+/* Contact & Service */
+
+.contact,
+.some-lesson,
+.our-service {
+    font-size: 15px;
+    background-color: #ebdfdf;
+    border-radius: 5px;
+    padding: 10px;
+}
+
+.contact h2,
+.some-lesson h2,
+.our-service h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+/* Footer */
+.copy-right {
+    background-color: #1a73e8;
+    color: white;
+    width: 100%;
+    text-align: center;
+    padding: 15px 0;
+}
+.lesson-back{
+    background-image: url(IMG/images\ lesson.jpeg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    object-fit: cover;
+    padding: 20px;
+    width: 100%;
+    font-size: 40px;
+    color: white;
+    text-align: center;
+}
+.speak-back{
+    background-image: url(IMG/speak.png.jpeg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    object-fit: cover;
+    padding: 20px;
+    width: 100%;
+    font-size: 40px;
+    color: white;
+    text-align: center;
+}
+
+/*BOOKS Page*/
+
+.book-image{
+    
+    display:flex;
+    justify-content: end;
+}
+#openbook{
+    height:20vh;
+    width:10vw;
+    margin-left:47px;
+    margin-top:30px;
+    padding-left: 40px;
+}
+#openimage{
+    height:80%;
+    width:100%;
+}
+
+#lesson_video{
+   height: 100%;
+}
+#lesson_videos{
+  height: 30vh;
+}
+
+.admin-query{
+    display: none;
+}
+
+.top  a{
+    background-color: green;
+    text-decoration: none;
+    padding: 10px;
+    color: white;
+    text-align: center;
+    border-radius: 100%;
+    right: 10px;
+    bottom: 10px;
+    position: fixed;
+}
+
+.lesson-card .btn {
+    border-radius: 20px;
+    font-size: 13px;
+}
+#shareModal{
+    display:none;
+    position:fixed; 
+    top:30%; left:35%; 
+    background:white; 
+    padding:20px; 
+    box-shadow:0px 0px 10px gray; 
+    z-index:999; 
+}
+#footer-end{
+    background-color: #053178;
+    margin-top: 10px;
+    width: 100%;
+    height: 60vh;
+}
+#login2{
+    width: 50vw;
+}
+#login2 img{
+width: 10vw; height: 20vh;
+}
+#signup2{
+    width: 50vw;
+}
+#signup2 img{
+    width: 15vw; height: 20vh;
+}
+#shareModal{
+    display:none;
+    position:fixed; 
+    top:30%; 
+    left:35%; 
+    background:white; padding:20px;
+    box-shadow:0px 0px 10px gray; z-index:999;
+}
+#search{
+    width: 50vw;
+}
+#follow{
+    height: 40px;
+    width: 50px;
+    border-radius: 10px;
+}
+/*MEDIA-QUERY ON PROJECT*/
+@media (max-width:768px) {
+.header label {
+    font-size: 17px;
+    font-weight: bold;
+}
+.links {
+    display: none;
+}
+.login{
+    display: none;
+}
+.header .men {
+    display: block;
+    background-color: transparent;
+}
+.word-welcome {
+    margin: 30px;
+}
+.contain-image {
+    width: 80%;
+    height: 200px;
+    margin-left: 2rem;
+
+}
+.contain-image-slide img {
+    width: 100%;
+    height: 200px;
+}
+.about-us {
+    text-align: center;
+}
+.contact,
+.some-lesson,
+.our-service {
+    text-align: center;
+}
+.book-image{
+    display:flex;
+    justify-content: center;
+}
+#openbook{
+    height:50vh;
+    width:100%;
+    margin-left:0px;
+    margin-top:0px;
+    padding-left: 0px;
+}
+
+#table-res{
+    font-size: 10px;
+}
+
+#lesson_videos{
+  height: 30vh;
+}
+#lesson_video{
+  font-size: 20px;
+}
+.table-responsive {
+    overflow-x: auto;
+  }
+.d-flex, .mb-3 .gap-2{
+    display: flex;
+    justify-content: center;
+}  
+#admin{
+    display: none;
+}
+.admin-query{
+    display: block;
+}
+.login1{
+    margin-top: 40px;
+}
+.login2{
+    margin-top: 900px;
+}
+#shareModal{
+  margin-right: 40rem;
+}
+#login2{
+    width: 100%;
+}
+#login2 img{
+width: 25vw; height: 20vh;
+
+}
+#signup2{
+    width: 100%;
+}
+#signup2 img{
+    width: 45vw; height: 25vh;
+}
+#share2{
+    background-color: #0e4193;
+    padding-bottom: 4px;
+    padding-top: 4px;
+    width: 50vw;
+}
+#share2 a{
+    margin: 5px;
+}
+#shareModal{
+    left: 20%;
+}
+#search{
+    width: 100%;
+   
+}
+
+}
+/* BACKGROUND OVERLAY */
+.share-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+    z-index: 999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* MODAL BOX */
+.share-content {
+    background: white;
+    padding: 25px;
+    width: 400px;
+    max-width: 90%;
+    border-radius: 10px;
+    box-shadow: 0px 5px 20px rgba(0,0,0,0.3);
+}
+
+/* RESPONSIVE FOR MOBILE */
+@media (max-width:768px) {
+
+    .share-content {
+        width: 95%;
+        padding: 20px;
+    }
+
+    .share-content h5 {
+        font-size: 18px;
+    }
+
+    .share-content .btn {
+        font-size: 14px;
+        padding: 8px;
+    }
+
+}
